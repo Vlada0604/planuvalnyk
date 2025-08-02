@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Планувальник завдань</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Планувальник завдань</h1>
+
+    <div class="task-input">
+      <input type="text" id="new-task" placeholder="Нове завдання">
+      <input type="date" id="task-deadline">
+      <button onclick="addTask()">Додати</button>
+    </div>
+
+    <div class="filters">
+      <button onclick="setFilter('all')">Усі</button>
+      <button onclick="setFilter('active')">Активні</button>
+      <button onclick="setFilter('completed')">Виконані</button>
+    </div>
+
+    <ul id="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
